@@ -1,0 +1,27 @@
+{
+  "title": "Product Hook & Demo Flow",
+  "aspect_ratio": "9:16",
+  "resolution": [1080, 1920],
+  "character_profile": {
+    "subject": "Young adult presenter in natural daylight room",
+    "wardrobe": "Casual olive crew-neck t-shirt",
+    "continuity_rules": "Keep consistent skin texture, natural hand motion, and soft window light"
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_sec": 6,
+      "camera": "Handheld close-up at eye level, subtle natural sway",
+      "action": "Holds product up near camera and starts a quick hook line",
+      "clip_path": null
+    },
+    {
+      "id": "shot_02",
+      "duration_sec": 7,
+      "camera": "Medium close-up, slight push-in",
+      "action": "Demonstrates everyday use with smooth natural hand movement",
+      "clip_path": null
+    }
+  ],
+  "voiceover_path": null
+}
